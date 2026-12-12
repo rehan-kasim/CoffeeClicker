@@ -1,10 +1,10 @@
 import '../index.css';
-import Upgrade from '../Upgrades.jsx';
+import Upgrade from '../components/Upgrade.jsx';
 
 function RightMenuContainer() {
   return (
     <section className="bg-roast text-on-roast border-[3px] border-line rounded-[20px] p-4">
-      <h2 className="m-0 mb-2.5 font-fredoka text-[22.5px] font-bold">Cafe menu</h2>
+      <h2 className="text-onroast m-0 mb-3.5 font-fredoka text-3xl font-bold">Cafe menu</h2>
       <Upgrade Name="Stronger beans" PerSec={0} PerClick={1} Price={15}></Upgrade>
       <Upgrade Name="Drip machine" PerSec={1} PerClick={0} Price={50}></Upgrade>
       <Upgrade Name="Barista" PerSec={0} PerClick={100} Price={1500}></Upgrade>
