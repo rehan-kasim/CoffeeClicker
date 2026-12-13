@@ -4,7 +4,7 @@ import Upgrade from '../components/Upgrade.jsx';
 function RightMenu({ beans, setBeans }) {
   const SharedVars = { Beans: beans, setBeans: setBeans }
   return (
-    <section className="bg-roast text-on-roast border-[3px] border-line rounded-[20px] p-4">
+    <section className="bg-roast text-on-roast border-[3px] border-line rounded-[20px] p-4 w-100">
       <h2 className="text-onroast m-0 mb-3.5 font-fredoka text-3xl font-bold">Cafe menu</h2>
       <Upgrade Name="Stronger beans" PerSec={0} PerClick={1} Price={15} {...SharedVars}></Upgrade>
       <Upgrade Name="Drip machine" PerSec={1} PerClick={0} Price={50} {...SharedVars}></Upgrade>
