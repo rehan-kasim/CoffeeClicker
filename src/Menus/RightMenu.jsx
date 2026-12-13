@@ -2,7 +2,7 @@ import '../index.css';
 import Upgrade from '../components/Upgrade.jsx';
 
 function RightMenu({ beans, setBeans }) {
-  const SharedVars = [beans, setBeans]
+  const SharedVars = { Beans: beans, setBeans: setBeans }
   return (
     <section className="bg-roast text-on-roast border-[3px] border-line rounded-[20px] p-4">
       <h2 className="text-onroast m-0 mb-3.5 font-fredoka text-3xl font-bold">Cafe menu</h2>

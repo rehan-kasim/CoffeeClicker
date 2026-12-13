@@ -9,7 +9,7 @@ function App() {
   return (
     <div>
       <p>Beans: {beans}</p>
-      <RightMenu Beans={beans} setBeans={setBeans}></RightMenu>
+      <RightMenu beans={beans} setBeans={setBeans}></RightMenu>
       <Footer setBeans={setBeans}></Footer>
     </div>
   )
