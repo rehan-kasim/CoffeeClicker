@@ -4,11 +4,11 @@ function Footer() {
   let ResetClicks = 0;
   return (
     <div>
-      <button>
-
+      <button className='underline text-amber-50 decoration-1'>
+        Start Over
       </button>
       <p>
-        <a></a>
+        Made with ♥ and lots of coffee
       </p>
     </div>
   )
