@@ -1,10 +1,9 @@
 import '../index.css';
 import { useState } from 'react';
-export let Beans = 100000000000;
 export let BeansPerSec = 0;
 export let BeansPerClick = 0;
 
-function Upgrade({ Name, PerSec, PerClick, Price }) {
+function Upgrade({ Name, PerSec, PerClick, Price, Beans, setBeans }) {
   
   let Value = "";
   let Amount = 0;
@@ -29,7 +28,7 @@ function Upgrade({ Name, PerSec, PerClick, Price }) {
           setOwned(Owned + 1)
           BeansPerSec += PerSec;
           BeansPerClick += PerClick;
-          Beans -= Price;
+          setBeans(Beans - Price);
         }}
         className="flex gap-3 items-center w-full text-left mt-2 px-3 py-2.5 border-3 border-line rounded-xl  bg-cream text-line cursor-pointer focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-caramel hover:-translate-y-0.5 focus:-translate-y-0.5">
         <span className="flex-1 min-w-0">

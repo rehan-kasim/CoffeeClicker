@@ -1,15 +1,17 @@
 import '../index.css';
 
-function Footer() {
-  let ResetClicks = 0;
+function Footer({ setBeans }) {
   return (
     <div>
-      <button className='underline text-amber-50 decoration-1'>
+      <button onClick={() => setBeans(0)}>
         Start Over
       </button>
-      <p>
-        Made with ♥ and lots of coffee
-      </p>
+
+      <footer className="mt-2 text-center text-[#7a5a48] dark:text-[#cda993]">
+        Made with <span className="text-red-400" aria-label="love">&#9829;</span> and lots of coffee
+      </footer>
     </div>
   )
 }
+
+export default Footer;
