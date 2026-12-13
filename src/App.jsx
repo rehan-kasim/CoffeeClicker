@@ -4,7 +4,7 @@ import RightMenu from './Menus/RightMenu.jsx';
 import Footer from './Menus/Footer.jsx';
 
 function App() {
-  const [beans, setBeans] = useState(100);
+  const [beans, setBeans] = useState(100000);
 
   return (
     <div>
