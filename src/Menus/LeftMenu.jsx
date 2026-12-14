@@ -1,5 +1,5 @@
 import '../index.css';
-import logo from '../coffee.png';
+import logo from '../assets/coffee.png';
 import { BeansPerClick, BeansPerSec } from '../components/Upgrade.jsx';
 
 function LeftMenu({ setTotalBeans, totalBeans, beans, setBeans }) {
