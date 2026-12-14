@@ -27,3 +27,20 @@ body{
         background-color: #1d1714;
     }
 }
+
+.pop {
+  position: absolute;
+  top: 40px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #653413;
+  pointer-events: none;
+  animation: floatUp 0.8s forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-70px);
+    opacity: 0;
+  }
+}
