@@ -4,6 +4,11 @@ import { BeansPerClick, BeansPerSec } from '../components/Upgrade.jsx';
 import { useState } from 'react';
 
 function LeftMenu({ setTotalBeans, totalBeans, beans, setBeans }) {
+
+  let rank;
+  let nextRank;
+  let start;
+  let goal;
   
   const [clicks, setClicks] = useState(0);
   
