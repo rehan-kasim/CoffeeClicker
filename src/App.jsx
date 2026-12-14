@@ -6,11 +6,12 @@ import LeftMenu from './Menus/LeftMenu.jsx';
 
 function App() {
   const [beans, setBeans] = useState(100000);
+  const [totalBeans, setTotalBeans] = useState(beans);
 
   return (
     <div className="px-10 py-10">
       <div className="flex flex-row flex-wrap justify-center items-start gap-8 w-full max-w-300 mx-auto">
-        <LeftMenu beans={beans} setBeans={setBeans}></LeftMenu>
+        <LeftMenu setTotalBeans={setTotalBeans} totalBeans={totalBeans} beans={beans} setBeans={setBeans}></LeftMenu>
         <RightMenu beans={beans} setBeans={setBeans}></RightMenu>
       </div>
       <Footer setBeans={setBeans}></Footer>
