@@ -10,7 +10,7 @@ function App() {
   return (
     <div className="px-10 py-10">
       <div className="flex flex-row flex-wrap justify-center items-start gap-8 w-full max-w-300 mx-auto">
-        <LeftMenu></LeftMenu>
+        <LeftMenu beans={beans} setBeans={setBeans}></LeftMenu>
         <RightMenu beans={beans} setBeans={setBeans}></RightMenu>
       </div>
       <Footer setBeans={setBeans}></Footer>
