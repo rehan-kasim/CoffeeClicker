@@ -2,7 +2,7 @@ import '../index.css';
 
 function Footer({ setBeans }) {
   return (
-    <div>
+    <div className="scale-105 mt-5">
       <p onClick={() => setBeans(0)}
         className='text-center underline cursor-pointer text-[#7a5a48] dark:text-[#cda993]'>
         Start Over

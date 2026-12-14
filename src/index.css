@@ -19,6 +19,7 @@
 
 body{
     background-color: #fdeee3;
+    overflow: hidden;
 }
 
 @media (prefers-color-scheme: dark){
