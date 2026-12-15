@@ -1,6 +1,6 @@
 import '../index.css';
 import { useState } from 'react';
-export let BeansPerSec = 0;
+export let BeansPerSec = 1;
 export let BeansPerClick = 1;
 
 function Upgrade({ Name, PerSec, PerClick, Price, Beans, setBeans }) {
