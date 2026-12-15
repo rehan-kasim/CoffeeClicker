@@ -5,12 +5,19 @@ import Footer from './Menus/Footer.jsx';
 import LeftMenu from './Menus/LeftMenu.jsx';
 
 function App() {
-  const [beans, setBeans] = useState(0);
-  const [totalBeans, setTotalBeans] = useState(beans);
-  const [perClick, setPerClick] = useState(1);
-  const [perSec, setPerSec] = useState(0);
+  const [beans, setBeans] = useState(Number(localStorage.getItem("beans")) || 0);
+  const [totalBeans, setTotalBeans] = useState(Number(localStorage.getItem("totalBeans")) || 0);
+  const [perClick, setPerClick] = useState(Number(localStorage.getItem("perClick")) || 0);
+  const [perSec, setPerSec] = useState(Number(localStorage.getItem("perSec")) || 0);
   const [resetCount, setResetCount] = useState(0);
 
+  useEffect(() => {
+    localStorage.setItem("beans", beans);
+    localStorage.setItem("totalBeans", totalBeans);
+    localStorage.setItem("perClick", perClick);
+    localStorage.setItem("perSec", perSec);
+  }, [beans, totalBeans, perClick, perSec]);
+  
   useEffect(() => {
     const timer = setInterval(() => {
       setBeans(beans => beans + perSec);
@@ -21,6 +28,7 @@ function App() {
   }, [perSec]);
 
   function resetGame() {
+    localStorage.clear();
     setBeans(0);
     setTotalBeans(0);
     setPerClick(1);

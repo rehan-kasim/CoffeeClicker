@@ -1,12 +1,16 @@
 import '../index.css';
-import { useState } from 'react';
+import { useState,useEffect } from 'react';
 
 function Upgrade({ Name, PerSec, PerClick, Price, Beans, setBeans, setPerClick, setPerSec }) {
   
   let Value = "";
   let Amount = 0;
 
-  const [Owned, setOwned] = useState(0);
+  const [Owned, setOwned] = useState(Number(localStorage.getItem("owned" + Name)) || 0);
+  
+  useEffect(() => {
+    localStorage.setItem("owned" + Name, Owned);
+  }, [Owned]);
   
   if (PerSec === 0) {
     Value = "Per Click";
