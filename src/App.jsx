@@ -23,7 +23,7 @@ function App() {
   function resetGame() {
     setBeans(0);
     setTotalBeans(0);
-    setPerClick(0);
+    setPerClick(1);
     setPerSec(0);
     setResetCount(resetCount + 1);
   }
