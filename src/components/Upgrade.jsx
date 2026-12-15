@@ -1,9 +1,7 @@
 import '../index.css';
 import { useState } from 'react';
-export let BeansPerSec = 1;
-export let BeansPerClick = 1;
 
-function Upgrade({ Name, PerSec, PerClick, Price, Beans, setBeans }) {
+function Upgrade({ Name, PerSec, PerClick, Price, Beans, setBeans, setPerClick, setPerSec }) {
   
   let Value = "";
   let Amount = 0;
@@ -26,8 +24,8 @@ function Upgrade({ Name, PerSec, PerClick, Price, Beans, setBeans }) {
       <button
         onClick={() => {
           setOwned(Owned + 1)
-          BeansPerSec += PerSec;
-          BeansPerClick += PerClick;
+          setPerSec(n => n + PerSec);
+          setPerClick(n => n + PerClick);
           setBeans(Beans - Price);
         }}
         className="flex gap-3 items-center w-full text-left mt-2 px-3 py-2.5 border-3 border-line rounded-xl  bg-cream text-line cursor-pointer focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-caramel hover:-translate-y-0.5 focus:-translate-y-0.5 active:translate-y-0.5">

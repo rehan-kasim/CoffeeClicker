@@ -1,6 +1,6 @@
 import '../index.css';
 
-function Footer({ setBeans }) {
+function Footer({ onReset }) {
   return (
     <div className="scale-105 mt-5">
       <p onClick={() => setBeans(0)}
