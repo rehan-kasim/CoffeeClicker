@@ -5,7 +5,7 @@ import Footer from './Menus/Footer.jsx';
 import LeftMenu from './Menus/LeftMenu.jsx';
 
 function App() {
-  const [beans, setBeans] = useState(100000);
+  const [beans, setBeans] = useState(0);
   const [totalBeans, setTotalBeans] = useState(beans);
 
   return (
