@@ -1,6 +1,7 @@
 import '../index.css';
 import logo from '../assets/coffee.png';
 import { useState } from 'react';
+import { formatNumber } from '../scripts/formatNumbers.js';
 
 function LeftMenu({ setTotalBeans, totalBeans, beans, setBeans, perClick, perSec }) {
 
@@ -31,7 +32,7 @@ function LeftMenu({ setTotalBeans, totalBeans, beans, setBeans, perClick, perSec
   return (
     <div className='text-center mr-10'>
       <p className='font-fredoka dark:text-[#fbe9dd] text-[#231f20] text-3xl font-bold'>Coffee Clicker</p>
-      <p className='font-fredoka dark:text-[#fbe9dd] text-[#231f20] text-6xl m-3'>{beans}</p>
+      <p className='font-fredoka dark:text-[#fbe9dd] text-[#231f20] text-6xl m-3'>{formatNumber(beans)}</p>
       <p className='text-[#7a5a48] dark:text-[#cda993]'>Beans · {perClick} per click · {perSec} per second</p>
       <div className='relative mt-3 h-90 w-90 flex justify-center items-center rounded-full bg-cream'>
         <img src={logo}
