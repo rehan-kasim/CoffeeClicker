@@ -7,7 +7,7 @@ import LeftMenu from './Menus/LeftMenu.jsx';
 function App() {
   const [beans, setBeans] = useState(Number(localStorage.getItem("beans")) || 0);
   const [totalBeans, setTotalBeans] = useState(Number(localStorage.getItem("totalBeans")) || 0);
-  const [perClick, setPerClick] = useState(Number(localStorage.getItem("perClick")) || 0);
+  const [perClick, setPerClick] = useState(Number(localStorage.getItem("perClick")) || 1);
   const [perSec, setPerSec] = useState(Number(localStorage.getItem("perSec")) || 0);
   const [resetCount, setResetCount] = useState(0);
 
