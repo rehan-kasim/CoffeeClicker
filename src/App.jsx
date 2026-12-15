@@ -10,10 +10,11 @@ function App() {
   const [totalBeans, setTotalBeans] = useState(beans);
 
   useEffect(() => {
-    setInterval(() => {
+    const timer = setInterval(() => {
       setBeans(beans => beans + BeansPerSec);
       setTotalBeans(totalBeans => totalBeans + BeansPerSec);
-    }, 1000)
+    }, 1000);
+    return () => clearInterval(timer);
   }, []);
   
   return (
