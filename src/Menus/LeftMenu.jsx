@@ -19,9 +19,11 @@ function LeftMenu({ setTotalBeans, totalBeans, beans, setBeans }) {
   } else if (totalBeans >= 10000) {
     rank = "Coffee chain"; nextRank = "Caffeine empire"; start = 10000; goal = 100000;
   } else if (totalBeans >= 1000) {
-    rank = "Corner café"; nextRank = "Coffee chain"; start = 1000; goal = 10000;
+    rank = "Corner cafe"; nextRank = "Coffee chain"; start = 1000; goal = 10000;
   } else if (totalBeans >= 100) {
-    rank = "Home brewer"; nextRank = "Corner café"; start = 100; goal = 1000;
+    rank = "Home brewer"; nextRank = "Corner cafe"; start = 100; goal = 1000;
+  } else if (totalBeans >= 0) {
+    rank = "Newbie"; nextRank = "Home brewer"; start = 0; goal = 100;
   }
 
   let percent = (totalBeans - start) / (goal - start) * 100;
