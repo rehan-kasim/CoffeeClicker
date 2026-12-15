@@ -17,6 +17,8 @@ function Upgrade({ Name, PerSec, PerClick, Price, Beans, setBeans, setPerClick, 
     Amount = PerSec;
   }
 
+  Price = Math.ceil(Price * 1.15 ** (Owned));
+  
   // Buyable or not function
 
   if (Beans >= Price) {
